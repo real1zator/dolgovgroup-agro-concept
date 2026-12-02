@@ -175,3 +175,34 @@ body.cinematic{--white:#f2f1e9;--ink:#eeece2;--muted:#a6afa2;--forest:#183923;--
   .cinematic .production-media { aspect-ratio: 16 / 10; }
   .cinematic .production-media img { will-change: auto; }
 }
+
+/* Section rhythm on the homepage. The gold segment starts at the content gutter. */
+.home-page main > :where(#introduction, #production-gallery, #production, .director-teaser, .equipment-tease, .cta-section) {
+  position: relative;
+}
+.home-page main > :where(#introduction, #production-gallery, #production, .director-teaser, .equipment-tease, .cta-section)::before {
+  content: '';
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline: max(var(--pad), calc((100% - 1720px) / 2 + var(--pad)));
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(90deg, #d6b66e 0 46px, #92a58b66 46px 100%);
+}
+.home-page main > #production-gallery { background: #17241b; }
+.home-page #production-gallery .atlas-section {
+  background: transparent;
+  padding-block: clamp(44px, 6vw, 88px);
+}
+.home-page main > #production { background: #101914; }
+
+@media (max-width: 760px) {
+  .home-page main > #introduction { padding-block: 48px; }
+  .home-page #production-gallery .atlas-section { padding-block: 42px; }
+  .home-page main > #production { padding-block: 32px 48px; }
+  .home-page #production .section-head { padding-top: 10px; }
+  .home-page #introduction .stat strong {
+    white-space: nowrap;
+    font-size: clamp(24px, 7.7vw, 38px);
+  }
+}
