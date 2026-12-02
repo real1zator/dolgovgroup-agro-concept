@@ -1,0 +1,14 @@
+{
+  "palette": {
+    "forest": "#163F2C",
+    "leaf": "#3C7144",
+    "grain": "#F2C75C",
+    "white": "#F6F9F4",
+    "ink": "#172A20",
+    "clay": "#D9E5D4"
+  },
+  "type": "Onest variable: one family, expressive large 600 headlines, calm 400 body",
+  "layout": "Panoramic agriculture hero, split horizon heading, field-to-product scroll story, asymmetric product photography, geographic enterprise explorer. Content aligned left.",
+  "motion": "One coherent harvest-to-product scroll scene, interactive image comparison and map, deliberate menu/modal feedback; reduced motion fallback.",
+  "review": "Keep actual regional imagery and company colors. Avoid generic SaaS card grid; product and geographic sections have different composition. Demo attribution in footer."
+}

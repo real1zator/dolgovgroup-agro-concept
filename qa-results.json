@@ -1,0 +1,76 @@
+{
+  "pages": [
+    {
+      "file": "index.html",
+      "title": "ДолговГрупп — сила земли в каждом продукте",
+      "h1": "Сила земли. В каждом продукте.",
+      "images": 9,
+      "forms": 1
+    },
+    {
+      "file": "about\\index.html",
+      "title": "О компании и Александр Чумиков — ДолговГрупп",
+      "h1": "Большое дело. На своей земле.",
+      "images": 1,
+      "forms": 1
+    },
+    {
+      "file": "contacts\\index.html",
+      "title": "Офисы, предприятия и продажи — контакты ДолговГрупп",
+      "h1": "Свяжемся по делу.",
+      "images": 0,
+      "forms": 2
+    },
+    {
+      "file": "eggs\\index.html",
+      "title": "Яйца Курочкино в Гурьевске — Гурьевская птицефабрика",
+      "h1": "Хорошее утро начинается в Гурьевске.",
+      "images": 4,
+      "forms": 2
+    },
+    {
+      "file": "equipment\\index.html",
+      "title": "Сельхозтехника AMAZONE и BERGMANN — Долгов Агро Тех",
+      "h1": "Техника, которая работает на урожай.",
+      "images": 1,
+      "forms": 2
+    },
+    {
+      "file": "fields\\index.html",
+      "title": "Поля и растениеводство — ДолговГрупп",
+      "h1": "Земля, которой мы занимаемся каждый день.",
+      "images": 5,
+      "forms": 1
+    },
+    {
+      "file": "products\\index.html",
+      "title": "Продукция агрохолдинга — ДолговГрупп",
+      "h1": "Продукты региона. Для дома и бизнеса.",
+      "images": 5,
+      "forms": 1
+    },
+    {
+      "file": "sources\\index.html",
+      "title": "Источники и информация о концепции",
+      "h1": "Источники и материалы.",
+      "images": 0,
+      "forms": 1
+    }
+  ],
+  "errors": [],
+  "static_check": "passed",
+  "js_syntax": "passed",
+  "browser_checks": {
+    "console_errors": 0,
+    "interactive_map": "passed",
+    "journey_scene_switch": "passed",
+    "machine_switch": "passed",
+    "product_filter": "passed",
+    "request_preparation_mailto": "passed",
+    "modal_open_close": "passed",
+    "mobile_menu": "passed",
+    "mobile_overflow_all_8_pages": "passed at CSS viewport width 375",
+    "desktop_eggs_layout": "passed at CSS width 1425",
+    "external_messages_sent": false
+  }
+}
