@@ -25,7 +25,8 @@ for (const item of readdirSync(output, { recursive: true, withFileTypes: true })
     .replaceAll('https://dolgovgroup-agro-concept.familiarbow8.chatgpt.site', canonical);
   writeFileSync(file, html);
 }
-for (const name of ['site.js', 'cinematic.js', 'ui.js', 'site.css', 'cinematic.css']) {
+const cssFiles = readdirSync(join(output, 'assets')).filter(name => name.endsWith('.css'));
+for (const name of ['site.js', 'cinematic.js', 'ui.js', ...cssFiles]) {
   const file = join(output, 'assets', name);
   let body = rewrite(readFileSync(file, 'utf8'));
   if (name === 'cinematic.js') body = body.replace("scope:'/'", `scope:'${base}/'`);

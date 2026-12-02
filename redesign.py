@@ -46,6 +46,14 @@ def transform_page(path,html):
   if 'указан в корпоративном справочнике' in n.get_text():n.string='Александр Вячеславович Чумиков руководит Калининградским торговым представительством. Должность подтверждена корпоративным справочником холдинга.'
  if path=='/':
   hero=s.select_one('.hero-photo');hero['src']='/assets/production-harvest-wide.webp';hero['alt']='Комбайн во время уборки урожая на полях холдинга'
+  media=s.new_tag('div',attrs={'class':'hero-media'})
+  hero.wrap(media)
+  media.append(s.select_one('.hero-stamp').extract())
+  hero_footer=s.select_one('.hero-footer')
+  hero_footer.select_one('p').decompose()
+  hero_footer.select_one('.scroll-cue').contents[-1].replace_with('О холдинге')
+  s.select_one('.hero-content').append(hero_footer.extract())
+  s.select_one('.hero-content').insert_after(media.extract())
   s.select_one('.hero h1').clear();s.select_one('.hero h1').append(BeautifulSoup('<span class="line"><span>ЗЕМЛЯ. ЛЮДИ.</span></span><span class="line"><span>НАСТОЯЩИЙ</span></span><span class="line"><span>ПРОДУКТ.</span></span>','html.parser'))
   s.select_one('.hero-copy').string='Выращиваем. Производим. Объединяем. Полный агропромышленный цикл на Калининградской земле.'
   intro=s.select_one('#introduction h2');intro.clear();intro.append(BeautifulSoup('БОЛЬШОЕ ДЕЛО.<br>ОТ САМОГО<br>ПЕРВОГО ЗЕРНА.','html.parser'))
