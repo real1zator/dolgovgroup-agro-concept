@@ -61,16 +61,22 @@
   "static_check": "passed",
   "js_syntax": "passed",
   "browser_checks": {
+    "tool": "@playwright/mcp 0.0.86",
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "all_8_routes_no_overflow": true,
     "console_errors": 0,
-    "interactive_map": "passed",
-    "journey_scene_switch": "passed",
-    "machine_switch": "passed",
-    "product_filter": "passed",
-    "request_preparation_mailto": "passed",
-    "modal_open_close": "passed",
-    "mobile_menu": "passed",
-    "mobile_overflow_all_8_pages": "passed at CSS viewport width 375",
-    "desktop_eggs_layout": "passed at CSS width 1425",
+    "console_warnings": 0,
+    "dialog_validation_and_mailto": true,
+    "production_stage_switch": true,
+    "stacked_cards": 6,
+    "pwa_manifest_icons": 3,
+    "real_offline_navigation": [
+      "/contacts/",
+      "/eggs/"
+    ],
+    "typescript_check": "passed",
     "external_messages_sent": false
-  }
+  },
+  "version": 2
 }

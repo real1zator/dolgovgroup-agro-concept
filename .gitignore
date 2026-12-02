@@ -1,4 +1,7 @@
 research/
+node_modules/
+.sites-runtime/
+.playwright-mcp/
 __pycache__/
 *.tar
 *.tar.gz

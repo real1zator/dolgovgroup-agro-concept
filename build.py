@@ -83,4 +83,6 @@ for path,(title,body,description) in PAGES.items():
 (DIST/'assets/favicon.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#163f2c"/><path d="M18 45V19c15-5 29 1 29 13S33 50 18 45Z" fill="none" stroke="#f2c75c" stroke-width="5"/><path d="M25 38V26c8-1 14 2 14 6s-6 7-14 6Z" fill="#f2c75c"/></svg>',encoding='utf-8')
 (DIST/'robots.txt').write_text('User-agent: *\nDisallow: /\n',encoding='utf-8')
 (DIST/'404.html').write_text((DIST/'index.html').read_text(encoding='utf-8').replace('<main id="main">','<main id="main"><div class="wrap section"><h1>Эта страница не найдена</h1><div class="actions"><a class="button" href="/">На главную</a></div></div><div hidden>') .replace('</main>','</div></main>'),encoding='utf-8')
-print(f'Built {len(PAGES)} pages in {DIST}')
+from redesign import apply_redesign
+apply_redesign(DIST)
+print(f'Built {len(PAGES)} cinematic pages in {DIST}')

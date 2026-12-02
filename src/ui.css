@@ -1,0 +1,56 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source "./**/*.{tsx,ts}";
+@theme inline {
+ --color-background: #172019;
+ --color-foreground: #f2eee4;
+ --color-card: #172019;
+ --color-card-foreground: #f2eee4;
+ --color-popover: #172019;
+ --color-popover-foreground: #f2eee4;
+ --color-primary: #f2c75c;
+ --color-primary-foreground: #122316;
+ --color-secondary: #283329;
+ --color-secondary-foreground: #f2eee4;
+ --color-muted: #263027;
+ --color-muted-foreground: #b6bcae;
+ --color-accent: #384833;
+ --color-accent-foreground: #f2eee4;
+ --color-destructive: #d65b42;
+ --color-destructive-foreground: #ffffff;
+ --color-border: #ffffff22;
+ --color-input: #ffffff22;
+ --color-ring: #f2c75c;
+ --radius-lg: 20px;
+ --radius-md: 12px;
+ --radius-sm: 8px;
+}
+@keyframes enter{from{opacity:0;transform:translate(-50%,-46%) scale(.97)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+@keyframes exit{from{opacity:1}to{opacity:0}}
+.animate-in{animation:enter .35s cubic-bezier(.22,1,.36,1)}
+.animate-out{animation:exit .18s ease-out}
+.request-dialog [data-state=open]{animation-duration:.35s}
+.request-dialog input,.request-dialog textarea{font-family:Inter,Arial,sans-serif;box-sizing:border-box}
+.request-dialog button{font-family:Inter,Arial,sans-serif}
+.request-dialog h2{font-family:Oswald,Arial,sans-serif;text-transform:uppercase;letter-spacing:-.025em}
+.request-dialog label{display:block;font-size:13px;font-weight:500;line-height:1.5;color:#b6bcae;margin-bottom:8px}
+.request-dialog .display-title{font-size:clamp(38px,4vw,60px);line-height:1.02;max-width:330px}
+.request-dialog :focus-visible{outline:none}
+.request-dialog [role=checkbox]:focus-visible,.request-dialog button:focus-visible{outline:2px solid #f2c75c;outline-offset:3px}
+.request-dialog [data-ui-close]{top:18px;right:18px;width:40px;height:40px;background:#ffffff0d;border-radius:50%;opacity:1;display:grid;place-items:center;z-index:5}
+.request-dialog [data-ui-close] svg{width:20px;height:20px}
+.request-dialog .portrait{width:62px;height:62px;border-radius:50%;object-fit:cover;object-position:49% 27%;border:2px solid #f2c75c;padding:3px}
+.request-dialog .upload-target{border:1px dashed #caa44188;background:#d8b35508;position:relative;min-height:145px;border-radius:20px;display:grid;place-content:center;text-align:center;padding:24px;cursor:pointer;transition:background .3s}
+.request-dialog .upload-target:hover,.request-dialog .upload-target.is-dragging{background:#d8b35518}
+.request-dialog .file-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.request-dialog .file-list span{font-size:12px;color:#e5dfce;background:#ffffff0b;padding:6px 10px;border-radius:8px;max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.request-dialog .dialog-side{background:radial-gradient(ellipse at bottom left,#9a793224,transparent 65%),#0f1711;padding:42px 32px}
+.request-dialog .dialog-main{padding:42px 36px}
+.request-dialog .request-result{border:1px solid #f2c75c66;background:#f2c75c0c;padding:22px;border-radius:20px}
+@keyframes request-panel{from{opacity:0;scale:.97}to{opacity:1;scale:1}}
+.request-dialog[data-state=open]{animation:request-panel .4s cubic-bezier(.22,1,.36,1)}
+@media(max-width:760px){.request-dialog{width:calc(100vw - 20px)!important;max-height:calc(100svh - 20px)!important;border-radius:24px!important}.request-dialog .dialog-side{padding:24px 24px 0;background:#172019}.request-dialog .dialog-main{padding:20px 24px 28px}.request-dialog .display-title{font-size:38px;max-width:500px;margin-top:20px}.request-dialog .side-body,.request-dialog .side-steps,.request-dialog .side-foot{display:none}.request-dialog .upload-target{min-height:120px;padding:18px}.request-dialog .portrait{width:49px;height:49px}}
+
+.request-dialog .portrait-frame{width:62px;height:62px;flex-shrink:0;border:2px solid #f2c75c;padding:3px;border-radius:50%;overflow:hidden;display:block}.request-dialog .portrait-frame .portrait{width:100%;height:100%;border:0;padding:0;object-fit:cover;object-position:45% 25%;transform:scale(1.7);transform-origin:45% 28%}
+@media(max-width:760px){.request-dialog .portrait-frame{width:49px;height:49px}.request-dialog .portrait-frame .portrait{width:100%;height:100%}}

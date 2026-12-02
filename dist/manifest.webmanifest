@@ -1,0 +1,43 @@
+{
+  "id": "/",
+  "name": "ДолговГрупп — демонстрационная концепция",
+  "short_name": "ДолговГрупп",
+  "description": "Поля, производство, продукция и контакты агрохолдинга. Частная демонстрационная концепция.",
+  "lang": "ru",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e1b12",
+  "theme_color": "#0e1b12",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Яйца Курочкино",
+      "url": "/eggs/"
+    },
+    {
+      "name": "Контакты",
+      "url": "/contacts/"
+    }
+  ]
+}

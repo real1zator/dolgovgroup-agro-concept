@@ -1,0 +1,13 @@
+import {build} from 'esbuild';
+import {spawnSync} from 'node:child_process';
+import {readFileSync,writeFileSync,readdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import path from 'node:path';
+await build({entryPoints:['src/site-ui.tsx'],bundle:true,minify:true,format:'esm',target:'es2022',outfile:'dist/assets/ui.js',jsx:'automatic',tsconfig:'tsconfig.json'});
+const css=spawnSync(process.execPath,['node_modules/@tailwindcss/cli/dist/index.mjs','-i','src/ui.css','-o','dist/assets/ui.css','--minify'],{stdio:'inherit'});if(css.status)process.exit(css.status);
+const files=readdirSync('dist/assets').filter(f=>!f.endsWith('.map')).map(f=>'/assets/'+f);
+const precache=['/','/fields/','/products/','/equipment/','/eggs/','/about/','/contacts/','/sources/','/offline.html','/manifest.webmanifest',...files];
+const version=createHash('sha256');for(const f of precache)version.update(readFileSync(path.join('dist',f.endsWith('/')?f+'index.html':f)));
+const key='dolgov-cinematic-'+version.digest('hex').slice(0,12);
+writeFileSync('dist/sw.js',`const CACHE=${JSON.stringify(key)};\nconst PRECACHE=${JSON.stringify(precache)};\n`+readFileSync('src/service-worker.js','utf8'));
+console.log(`Built shadcn UI and PWA: ${precache.length} offline resources, ${key}`);
