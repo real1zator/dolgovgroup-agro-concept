@@ -109,3 +109,54 @@ body.cinematic{--white:#f2f1e9;--ink:#eeece2;--muted:#a6afa2;--forest:#183923;--
   .cinematic .director-teaser h2 { font-size: clamp(40px, 13vw, 52px); }
   .cinematic .map-section h2 { font-size: clamp(36px, 11vw, 42px); }
 }
+
+/* Shared mobile gutters and natural scroll while browser controls change height. */
+@media (max-width: 760px) {
+  html { scroll-behavior: auto; overscroll-behavior-x: none; }
+  body.cinematic { --pad: clamp(16px, 5vw, 22px); overscroll-behavior-x: none; }
+  .cinematic main { overflow-x: clip; }
+  .cinematic.home-page .header,
+  .cinematic.home-page .header.is-scrolled {
+    position: relative;
+    inset: auto;
+    margin: 10px var(--pad) 0;
+    height: 60px;
+    border-radius: 18px;
+  }
+  .cinematic .header.inner { height: 60px; border-radius: 18px; margin-inline: var(--pad); }
+  .cinematic .hero-content { padding-block: 27px 22px; }
+  .cinematic .hero h1 { font-size: clamp(34px, 10.1vw, 64px); overflow-wrap: anywhere; }
+  .cinematic .hero .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 410px; }
+  .cinematic .hero .actions .button { display: inline-flex; text-align: center; padding-inline: 8px; line-height: 1.25; min-width: 0; }
+  .cinematic .hero-photo { transform: none !important; }
+  .cinematic .hero-media { height: auto; aspect-ratio: 16 / 9; }
+  .cinematic .to-top { display: none; }
+  .cinematic .office-grid,
+  .cinematic .contact-row,
+  .cinematic .map-layout { grid-template-columns: minmax(0, 1fr); }
+  .cinematic .office-card { min-width: 0; border-radius: 18px; padding: 22px; }
+  .cinematic .office-card h2 { font-size: clamp(26px, 7.3vw, 34px); overflow-wrap: anywhere; }
+  .cinematic .office-card a,
+  .cinematic .contact-row a,
+  .cinematic .breadcrumb { overflow-wrap: anywhere; }
+  .cinematic .breadcrumb { flex-wrap: wrap; }
+  .cinematic .production-stack { padding-inline: var(--pad); display: grid; gap: 14px; }
+  .cinematic .production-card {
+    position: relative;
+    top: auto;
+    min-height: 0;
+    height: auto;
+    max-height: none;
+    margin: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    border-radius: 18px;
+    box-shadow: none;
+    will-change: auto;
+  }
+  .cinematic .production-copy { padding: 22px; }
+  .cinematic .production-copy h3,
+  .cinematic .section-head h2 { overflow-wrap: anywhere; }
+  .cinematic .production-media { aspect-ratio: 16 / 10; }
+  .cinematic .production-media img { will-change: auto; }
+}

@@ -3,7 +3,7 @@ const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelect
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mobile=$('#mobile-nav'), menuButton=$('[data-menu]');
 function closeMenu(){mobile.hidden=true;menuButton?.setAttribute('aria-expanded','false');document.body.classList.remove('locked');menuButton?.focus({preventScroll:true});}
-menuButton?.addEventListener('click',()=>{mobile.hidden=false;menuButton.setAttribute('aria-expanded','true');document.body.classList.add('locked');$('[data-menu-close]',mobile).focus();});
+menuButton?.addEventListener('click',()=>{mobile.hidden=false;menuButton.setAttribute('aria-expanded','true');document.body.classList.add('locked');$('[data-menu-close]',mobile).focus({preventScroll:true});});
 $('[data-menu-close]')?.addEventListener('click',closeMenu);
 mobile?.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu();if(e.key==='Tab'){const els=$$('a,button',mobile);if(e.shiftKey&&document.activeElement===els[0]){e.preventDefault();els.at(-1).focus();}else if(!e.shiftKey&&document.activeElement===els.at(-1)){e.preventDefault();els[0].focus();}}});
 const dialog=$('#contact-dialog');let lastTrigger=null;
@@ -25,7 +25,7 @@ function updateScroll(){const max=document.documentElement.scrollHeight-innerHei
 addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(updateScroll);ticking=true;}},{passive:true});updateScroll();
 topButton?.addEventListener('click',()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'}));
 if(window.gsap&&window.ScrollTrigger&&!reduce){
- gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+ gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true, autoRefreshEvents:'DOMContentLoaded,load,resize'});
  if($('.hero')){const tl=gsap.timeline({defaults:{ease:'power3.out'}});tl.from('.hero h1 .line>span',{yPercent:110,duration:1.2,stagger:.13},.15).from('.hero-copy,.hero-content .actions,.hero-location',{y:18,opacity:0,duration:.9,stagger:.1},.6);gsap.fromTo('.hero-photo',{scale:1.05,yPercent:0},{yPercent:3,scale:1.12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});}
  const journey=$('.journey');if(journey){const scenes=$$('.journey-scene',journey),tabs=$$('[data-journey]',journey);let active=0,st;
  function show(i){if(i===active)return;const old=active;active=i;gsap.to(scenes[old],{autoAlpha:0,duration:.55,overwrite:true});gsap.to(scenes[i],{autoAlpha:1,duration:.55,overwrite:true});gsap.fromTo($('img',scenes[i]),{scale:1.12},{scale:1,duration:1.3,ease:'power2.out',overwrite:true});gsap.fromTo($('.journey-caption',scenes[i]),{y:24,opacity:0},{y:0,opacity:1,duration:.65,delay:.1,overwrite:true});tabs.forEach((b,j)=>{b.classList.toggle('active',j===i);b.setAttribute('aria-pressed',String(j===i));});}
