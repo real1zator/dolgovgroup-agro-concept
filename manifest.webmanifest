@@ -1,0 +1,47 @@
+{
+  "id": "/dolgovgroup-agro-concept/",
+  "name": "ДолговГрупп — демонстрационная концепция",
+  "short_name": "ДолговГрупп",
+  "description": "Поля, производство, продукция и контакты агрохолдинга. Демонстрационная концепция.",
+  "lang": "ru",
+  "start_url": "/dolgovgroup-agro-concept/",
+  "scope": "/dolgovgroup-agro-concept/",
+  "display": "standalone",
+  "background_color": "#0e1b12",
+  "theme_color": "#0e1b12",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/dolgovgroup-agro-concept/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/dolgovgroup-agro-concept/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/dolgovgroup-agro-concept/assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Яйца Курочкино",
+      "url": "/dolgovgroup-agro-concept/eggs/"
+    },
+    {
+      "name": "Контакты",
+      "url": "/dolgovgroup-agro-concept/contacts/"
+    },
+    {
+      "name": "Магазины «Наш продукт»",
+      "url": "/dolgovgroup-agro-concept/stores/"
+    }
+  ]
+}
