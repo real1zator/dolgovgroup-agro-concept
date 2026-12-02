@@ -27,7 +27,7 @@ def transform_page(path,html):
  s=BeautifulSoup(html,'html.parser');s.body['class']=['cinematic']+(['home-page'] if path=='/' else [])
  for n in s.select('dialog#contact-dialog'):n.decompose()
  s.body.append(s.new_tag('div',id='ui-root'))
- for file in ['cinematic.css','ui.css']:s.head.append(s.new_tag('link',rel='stylesheet',href='/assets/'+file))
+ for file in ['cinematic.css','ui.css','production-gallery.css']:s.head.append(s.new_tag('link',rel='stylesheet',href='/assets/'+file))
  for file,typ in [('cinematic.js',None),('ui.js','module')]:
   n=s.new_tag('script',src='/assets/'+file);n['defer']=''
   if typ:n['type']=typ
@@ -35,6 +35,7 @@ def transform_page(path,html):
  s.head.append(s.new_tag('link',rel='manifest',href='/manifest.webmanifest'))
  s.head.append(s.new_tag('link',rel='apple-touch-icon',href='/assets/apple-touch-icon.png'))
  s.head.append(s.new_tag('meta',attrs={'name':'apple-mobile-web-app-capable','content':'yes'}))
+ s.head.append(s.new_tag('meta',attrs={'name':'mobile-web-app-capable','content':'yes'}))
  s.head.append(s.new_tag('meta',attrs={'name':'apple-mobile-web-app-status-bar-style','content':'black-translucent'}))
  meta=s.find('meta',attrs={'name':'theme-color'})
  if meta:meta['content']='#0e1b12'
@@ -49,6 +50,7 @@ def transform_page(path,html):
   s.select_one('.hero-copy').string='Выращиваем. Производим. Объединяем. Полный агропромышленный цикл на Калининградской земле.'
   intro=s.select_one('#introduction h2');intro.clear();intro.append(BeautifulSoup('БОЛЬШОЕ ДЕЛО.<br>ОТ САМОГО<br>ПЕРВОГО ЗЕРНА.','html.parser'))
   s.select_one('.journey').replace_with(BeautifulSoup(production_stack(),'html.parser'))
+  s.select_one('#introduction').insert_after(BeautifulSoup('<div id="production-gallery"></div>','html.parser'))
   s.select_one('.product-showcase').find_parent('section').replace_with(BeautifulSoup(director_teaser(),'html.parser'))
  if path=='/eggs/':
   h=s.select_one('.egg-hero h1');h.clear();h.append(BeautifulSoup('ГУРЬЕВСК.<br>ХОРОШЕЕ УТРО<br>НАЧИНАЕТСЯ ЗДЕСЬ.','html.parser'))
@@ -65,13 +67,22 @@ def transform_page(path,html):
   for n in s.select('.source-item p'):
    if 'Достоверный портрет не найден' in n.get_text():n.string='Александр Вячеславович Чумиков — директор КТП в Гурьевске по корпоративному справочнику. Портрет предоставлен пользователем для этой концепции.'
   s.select_one('.source-list').append(BeautifulSoup('<article class="source-item"><h2>Портрет руководителя</h2><p>Фотография Александра Чумикова предоставлена пользователем в этом проекте.</p></article>','html.parser'))
+ photo_indices={'production-harvest-aerial':0,'production-egg-sorting':1,'production-dairy-processing':2,'production-meat-line':3,'production-elevator-silos':4,'production-egg-conveyor':5,'production-egg-packing':6,'production-dairy-packaging':7}
+ for media in s.select('.production-media, .factory-scanner'):
+  im=media.select_one('img')
+  if not im:continue
+  name=im.get('src','').split('/')[-1].replace('.webp','')
+  if name not in photo_indices:continue
+  button=s.new_tag('button',type='button',attrs={'class':'photo-inspect','data-photo-index':str(photo_indices[name]),'aria-label':'Рассмотреть фото: '+im.get('alt','Производство')})
+  button.append(BeautifulSoup('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg><span>Рассмотреть</span>','html.parser'))
+  media.append(button)
  footer=s.select_one('.footer-bottom>div')
  if footer:
   n=s.new_tag('button',type='button',attrs={'data-install':'','hidden':''});n.string='Установить приложение';footer.append(n)
  return str(s)
 
 def write_pwa(dist):
- manifest={'id':'/','name':'ДолговГрупп — демонстрационная концепция','short_name':'ДолговГрупп','description':'Поля, производство, продукция и контакты агрохолдинга. Частная демонстрационная концепция.','lang':'ru','start_url':'/','scope':'/','display':'standalone','background_color':'#0e1b12','theme_color':'#0e1b12','prefer_related_applications':False,'icons':[{'src':'/assets/icon-192.png','sizes':'192x192','type':'image/png','purpose':'any'},{'src':'/assets/icon-512.png','sizes':'512x512','type':'image/png','purpose':'any'},{'src':'/assets/icon-maskable-512.png','sizes':'512x512','type':'image/png','purpose':'maskable'}],'shortcuts':[{'name':'Яйца Курочкино','url':'/eggs/'},{'name':'Контакты','url':'/contacts/'}]}
+ manifest={'id':'/','name':'ДолговГрупп — демонстрационная концепция','short_name':'ДолговГрупп','description':'Поля, производство, продукция и контакты агрохолдинга. Демонстрационная концепция.','lang':'ru','start_url':'/','scope':'/','display':'standalone','background_color':'#0e1b12','theme_color':'#0e1b12','prefer_related_applications':False,'icons':[{'src':'/assets/icon-192.png','sizes':'192x192','type':'image/png','purpose':'any'},{'src':'/assets/icon-512.png','sizes':'512x512','type':'image/png','purpose':'any'},{'src':'/assets/icon-maskable-512.png','sizes':'512x512','type':'image/png','purpose':'maskable'}],'shortcuts':[{'name':'Яйца Курочкино','url':'/eggs/'},{'name':'Контакты','url':'/contacts/'}]}
  (dist/'manifest.webmanifest').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
  (dist/'offline.html').write_text('<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Вы офлайн — ДолговГрупп</title><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/cinematic.css"></head><body class="cinematic"><main class="wrap section"><span class="mini-label">Сохранённая версия</span><h1 style="font:600 clamp(50px,8vw,100px)/1 Oswald,sans-serif">СЕЙЧАС ВЫ ОФЛАЙН.</h1><p style="margin-top:30px;font-size:19px">Основные страницы доступны без подключения. Для почты и внешних карт понадобится интернет.</p><div class="actions"><a class="button yellow" href="/">На главную</a><a class="button outline" href="/contacts/">Контакты компании</a></div></main></body></html>',encoding='utf-8')
 

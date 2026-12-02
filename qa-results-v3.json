@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "tool": "connected Playwright MCP",
+  "desktop": {
+    "viewport": "1440x1000",
+    "accordion": true,
+    "lightbox": true,
+    "keyboardNavigation": true,
+    "focusRestoration": true,
+    "factorySelectedPhoto": "Упаковка"
+  },
+  "mobile": {
+    "viewport": "390x844",
+    "routesChecked": [
+      "/",
+      "/fields/",
+      "/products/",
+      "/equipment/",
+      "/eggs/",
+      "/about/",
+      "/contacts/",
+      "/sources/"
+    ],
+    "horizontalOverflow": false,
+    "brokenImages": 0,
+    "bottomNavigation": true,
+    "dialogWithinViewport": true
+  },
+  "inquiry": {
+    "consentRequired": true,
+    "mailtoDraft": true,
+    "serverSubmission": false
+  },
+  "pwa": {
+    "manifestDisplay": "standalone",
+    "icons": 3,
+    "freshContextOfflineGallery": true,
+    "freshContextOfflineContacts": true,
+    "reducedMotion": true,
+    "versionedAssetUrls": true
+  },
+  "finalScenarioJavaScriptErrors": 0,
+  "build": "passed",
+  "typecheck": "passed",
+  "mcp": {
+    "sequentialThinking": "used",
+    "context7": "Radix Dialog APIs",
+    "shadcn": "registry search and existing Dialog/Button components",
+    "21st": "catalog search; code retrieval unavailable (daily free limit exhausted)"
+  }
+}

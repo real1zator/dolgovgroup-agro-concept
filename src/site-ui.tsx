@@ -1,5 +1,6 @@
 import * as React from 'react';
 import {createRoot} from 'react-dom/client';
+import {ProductionGallery,PhotoLightbox} from './production-gallery';
 import {Dialog,DialogContent,DialogTitle,DialogDescription} from './components/ui/dialog';
 import {Button} from './components/ui/button';
 import {Input} from './components/ui/input';
@@ -22,4 +23,5 @@ function RequestDialog(){
  </DialogContent></Dialog>;
 }
 function MobileDock(){const path=location.pathname;return <nav className="mobile-dock" aria-label="Нижняя мобильная навигация">{[{href:'/',label:'Главная',Icon:Home},{href:'/fields/',label:'Поля',Icon:Layers3},{href:'/eggs/',label:'Курочкино',Icon:Egg},{href:'/contacts/',label:'Контакты',Icon:MapPin}].map(({href,label,Icon})=><a href={href} key={href} aria-current={path===href?'page':undefined}><Icon strokeWidth={1.7}/><span>{label}</span></a>)}<button type="button" onClick={e=>window.dispatchEvent(new CustomEvent('dolgov:request',{detail:{topic:'Запрос поставки',trigger:e.currentTarget}}))}><span className="dock-plus"><Plus/></span><span>Запрос</span></button></nav>;}
-const root=document.getElementById('ui-root');if(root)createRoot(root).render(<><RequestDialog/><MobileDock/></>);
+const root=document.getElementById('ui-root');if(root)createRoot(root).render(<><RequestDialog/><PhotoLightbox/><MobileDock/></>);
+const gallery=document.getElementById('production-gallery');if(gallery)createRoot(gallery).render(<ProductionGallery/>);
