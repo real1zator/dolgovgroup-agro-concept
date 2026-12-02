@@ -52,6 +52,8 @@ def transform_page(path,html):
   s.select_one('.journey').replace_with(BeautifulSoup(production_stack(),'html.parser'))
   s.select_one('#introduction').insert_after(BeautifulSoup('<div id="production-gallery"></div>','html.parser'))
   s.select_one('.product-showcase').find_parent('section').replace_with(BeautifulSoup(director_teaser(),'html.parser'))
+ if path=='/stores/':
+  for file in ['leaflet.css','stores.css']:s.head.append(s.new_tag('link',rel='stylesheet',href='/assets/'+file))
  if path=='/eggs/':
   h=s.select_one('.egg-hero h1');h.clear();h.append(BeautifulSoup('ГУРЬЕВСК.<br>ХОРОШЕЕ УТРО<br>НАЧИНАЕТСЯ ЗДЕСЬ.','html.parser'))
   s.select_one('.egg-hero').parent.insert_after(BeautifulSoup(egg_details(),'html.parser'))

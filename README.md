@@ -1,6 +1,6 @@
 # ДолговГрупп — кинематографическая концепция
 
-Восемь статических маршрутов с островками React/shadcn, GSAP и ScrollTrigger.
+Девять статических маршрутов с островками React/shadcn, GSAP и ScrollTrigger.
 
 ## Сборка
 
@@ -34,6 +34,8 @@ manifest.webmanifest, иконки 192/512 и maskable, standalone. Service work
 
 21st MCP использован для поиска визуальных направлений (Hover Expand / Gallery Modal Accordion). На момент работы бесплатная квота получения кода была исчерпана; закрытый код этих компонентов не использован. Композиция создана в проекте, примитивы взяты из shadcn. API Dialog проверен через Context7; структура — через Sequential Thinking; сценарии — подключённым Playwright MCP.
 
-Публичная демонстрация: https://dolgovgroup-agro-concept.familiarbow8.chatgpt.site/
+Публичная демонстрация: https://real1zator.github.io/dolgovgroup-agro-concept/
 
 Публикация не делает проект официальным сайтом компании. Изображения и товарные знаки принадлежат их владельцам. Секреты MCP не нужны для сборки и в репозитории отсутствуют.
+
+Карта «Наш продукт» использует Leaflet и подложку OpenStreetMap. Адреса и координаты с указанием источника находятся в src/stores.json. Для сборки под GitHub Pages выполните npm run build:pages. Папка dist-pages публикуется в корне ветки gh-pages.

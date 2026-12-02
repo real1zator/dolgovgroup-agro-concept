@@ -1,0 +1,688 @@
+[
+  {
+    "city": "Калининград",
+    "address": "пгт Прибрежный, ул. Заводская, 29А",
+    "lat": 54.6511892,
+    "lon": 20.3324107,
+    "source": "https://www.newkaliningrad.ru/catalog/23978706-nash-produkt-pribrezhnyy-zavodskaya-29a.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "пгт Прибрежный, ул. Заводская, 31",
+    "lat": 54.651476,
+    "lon": 20.3317918,
+    "source": "https://www.newkaliningrad.ru/catalog/23599207-nash-produkt-pribrega.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "пгт Чкаловск, ул. Беланова, 29",
+    "lat": 54.7695128,
+    "lon": 20.4466171,
+    "source": "https://www.newkaliningrad.ru/catalog/23978707-nash-produkt-chkalovsk-bilanova-29.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "пр-т Советский, 159",
+    "lat": 54.74246,
+    "lon": 20.46524,
+    "source": "https://www.newkaliningrad.ru/catalog/23978695-nash-produkt-sovetskiy-prospekt-159.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Автомобильная, 21",
+    "lat": 54.6746328,
+    "lon": 20.4934904,
+    "source": "https://www.newkaliningrad.ru/catalog/23599535-nash-produkt-avtomobilnaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Аксакова, 137Б",
+    "lat": 54.7111429,
+    "lon": 20.585571,
+    "source": "https://www.newkaliningrad.ru/catalog/23599469-nash-produkt-aksakova.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Александра Невского, 52А",
+    "lat": 54.731355,
+    "lon": 20.5316885,
+    "source": "https://www.newkaliningrad.ru/catalog/23978698-nash-produkt-nevskogo-52a.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Артиллерийская, 63",
+    "lat": 54.732021,
+    "lon": 20.5488659,
+    "source": "https://www.newkaliningrad.ru/catalog/23599460-nash-produkt-artilleriyskaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Б.Хмельницкого, 71",
+    "lat": 54.697473,
+    "lon": 20.5111962,
+    "source": "https://www.newkaliningrad.ru/catalog/23599467-nash-produkt-hmelnickogo.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Багратиона, 96",
+    "lat": 54.699493,
+    "lon": 20.50603,
+    "source": "https://www.newkaliningrad.ru/catalog/23599473-nash-produkt-bagrationa-1.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Батальная, 54Г",
+    "lat": 54.6755492,
+    "lon": 20.499594,
+    "source": "https://www.newkaliningrad.ru/catalog/23978691-nash-produkt-batalnaya54g.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Батальная, 75",
+    "lat": 54.675232,
+    "lon": 20.5101931,
+    "source": "https://www.newkaliningrad.ru/catalog/23599501-nash-produkt-batalnaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Генерал-лейтенанта Захарова, 2А",
+    "lat": 54.735297,
+    "lon": 20.471191,
+    "source": "https://www.newkaliningrad.ru/catalog/12003001-dolgovgrupp-6.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Генерал-лейтенанта Захарова, 3",
+    "lat": 54.734773,
+    "lon": 20.470304,
+    "source": "https://www.newkaliningrad.ru/catalog/12002994-dolgovgrupp-5.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Генерала Соммера, 29-37",
+    "lat": 54.7168925,
+    "lon": 20.5118817,
+    "source": "https://www.newkaliningrad.ru/catalog/23599250-nash-produkt-sommera.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Генерала Толстикова, 21",
+    "lat": 54.673898,
+    "lon": 20.494478,
+    "source": "https://www.newkaliningrad.ru/catalog/23599283-nash-produkt-tolstikova.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Генерала Челнокова, 21",
+    "lat": 54.7386053,
+    "lon": 20.4855323,
+    "source": "https://www.newkaliningrad.ru/catalog/12003048-dolgovgrupp-15.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Герцена, 36",
+    "lat": 54.7495878,
+    "lon": 20.5293862,
+    "source": "https://www.newkaliningrad.ru/catalog/23599503-nash-produkt-gercena.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Горького, 170",
+    "lat": 54.7490383,
+    "lon": 20.5018426,
+    "source": "https://www.newkaliningrad.ru/catalog/23599514-nash-produkt-gorkogo.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Дачная, 6",
+    "lat": 54.7123545,
+    "lon": 20.546472,
+    "source": "https://www.newkaliningrad.ru/catalog/23599572-nash-produkt-dachnaya6.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Дзержинского, 79",
+    "lat": 54.6902865,
+    "lon": 20.5313331,
+    "source": "https://www.newkaliningrad.ru/catalog/12002970-dolgovgrupp.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Интернациональная, 30",
+    "lat": 54.6689313,
+    "lon": 20.5014003,
+    "source": "https://www.newkaliningrad.ru/catalog/12003004-dolgovgrupp-7.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Интернациональная, 76",
+    "lat": 54.668824,
+    "lon": 20.51033,
+    "source": "https://www.newkaliningrad.ru/catalog/23599561-nash-produkt-internacionalnaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Интернациональная, 79",
+    "lat": 54.6698849,
+    "lon": 20.5110596,
+    "source": "https://www.newkaliningrad.ru/catalog/12003062-dolgovgrupp-20.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Камская, 6",
+    "lat": 54.6802513,
+    "lon": 20.455807,
+    "source": "https://www.newkaliningrad.ru/catalog/23978685-nash-produkt-kamskaya-6.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Камская, 63",
+    "lat": 54.6707953,
+    "lon": 20.4668996,
+    "source": "https://www.newkaliningrad.ru/catalog/23599508-nash-produkt-kamskaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Карла Маркса, 16",
+    "lat": 54.7285776,
+    "lon": 20.4825772,
+    "source": "https://www.newkaliningrad.ru/catalog/23978703-nash-produkt-marksa-16.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Карла Маркса, 33",
+    "lat": 54.7258187,
+    "lon": 20.4723571,
+    "source": "https://www.newkaliningrad.ru/catalog/23599539-nash-produkt-marksa.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Каштановая аллея, 81",
+    "lat": 54.710293,
+    "lon": 20.509007,
+    "source": "https://www.newkaliningrad.ru/catalog/23978692-nash-produkt-kashtanovaya-alleya-81.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Киевская, 80",
+    "lat": 54.6813896,
+    "lon": 20.4745239,
+    "source": "https://www.newkaliningrad.ru/catalog/12003017-dolgovgrupp-kievskaya-1.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Коммунистическая, 34",
+    "lat": 54.674103,
+    "lon": 20.482527,
+    "source": "https://www.newkaliningrad.ru/catalog/23599471-nash-produkt-kommunisticheskaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Космонавта Леонова, 52",
+    "lat": 54.7314719,
+    "lon": 20.4817785,
+    "source": "https://www.newkaliningrad.ru/catalog/12003053-dolgovgrupp-17.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Красная, 45",
+    "lat": 54.727975,
+    "lon": 20.4741231,
+    "source": "https://www.newkaliningrad.ru/catalog/23599272-nash-produkt-krasnaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Красносельская, 45",
+    "lat": 54.713033,
+    "lon": 20.442922,
+    "source": "https://www.newkaliningrad.ru/catalog/23599274-nash-produkt-krasnoselskaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Куйбышева, 109-111",
+    "lat": 54.725566,
+    "lon": 20.5385241,
+    "source": "https://www.newkaliningrad.ru/catalog/12003019-dolgovgrupp-11.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Кутаисская, 1",
+    "lat": 54.7104108,
+    "lon": 20.5789908,
+    "source": "https://www.newkaliningrad.ru/catalog/23599457-nash-produkt-kutaisskaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Лукашова, 28",
+    "lat": 54.7707153,
+    "lon": 20.4537119,
+    "source": "https://www.newkaliningrad.ru/catalog/23599476-nash-produkt-lukashova.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Мариупольская, 14",
+    "lat": 54.708501,
+    "lon": 20.498823,
+    "source": "https://www.newkaliningrad.ru/catalog/12003072-dolgovgrupp-23.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Маршала Борзова, 74",
+    "lat": 54.736301,
+    "lon": 20.46282,
+    "source": "https://www.newkaliningrad.ru/catalog/23978688-nash-produkt-borzova-74.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Машиностроительная, 62",
+    "lat": 54.6790513,
+    "lon": 20.5036024,
+    "source": "https://www.newkaliningrad.ru/catalog/23599496-nash-produkt-mashinostroitelnaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Миклухо-Маклая, 10",
+    "lat": 54.7076652,
+    "lon": 20.5717704,
+    "source": "https://www.newkaliningrad.ru/catalog/23978700-nash-produkt-miklukho-maklaya-10.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Мусоргского, 8",
+    "lat": 54.725211,
+    "lon": 20.4993279,
+    "source": "https://www.newkaliningrad.ru/catalog/23978693-nash-produkt-produkt-musorskogo-8.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Н.Карамзина, 33",
+    "lat": 54.666443,
+    "lon": 20.506711,
+    "source": "https://www.newkaliningrad.ru/catalog/23599540-nash-produkt-karamzina.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Нарвская, 46",
+    "lat": 54.731745,
+    "lon": 20.497953,
+    "source": "https://www.newkaliningrad.ru/catalog/23599491-nash-produkt-narvskaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Озерная, 1А",
+    "lat": 54.736036,
+    "lon": 20.5092283,
+    "source": "https://www.newkaliningrad.ru/catalog/23599480-nash-produkt-ozernaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Октябрьская, 37",
+    "lat": 54.7020646,
+    "lon": 20.5173959,
+    "source": "https://www.newkaliningrad.ru/catalog/23978702-nash-produkt-oktyabrskaya-37.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Подполковника Емельянова, 282",
+    "lat": 54.6751192,
+    "lon": 20.6221858,
+    "source": "https://www.newkaliningrad.ru/catalog/23599546-nash-produkt-emelyanova-1.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Полоцкая, 22",
+    "lat": 54.7039674,
+    "lon": 20.5007599,
+    "source": "https://www.newkaliningrad.ru/catalog/23978699-nash-produkt-polotskaya-22.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Портовая, 20В",
+    "lat": 54.7053907,
+    "lon": 20.4976216,
+    "source": "https://www.newkaliningrad.ru/catalog/23978694-nash-produkt-portovaya-20v.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Согласия, 14А",
+    "lat": 54.743223,
+    "lon": 20.493399,
+    "source": "https://www.newkaliningrad.ru/catalog/23599530-nash-produkt-soglasiya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Старшины Дадаева, 62, пав. 3",
+    "lat": 54.7289442,
+    "lon": 20.5421993,
+    "source": "https://www.newkaliningrad.ru/catalog/12003066-dolgovgrupp-21.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Театральная, 29-33",
+    "lat": 54.7174965,
+    "lon": 20.4983046,
+    "source": "https://www.newkaliningrad.ru/catalog/23599463-nash-produkt-teatralnaya.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. У.Громовой, 94",
+    "lat": 54.6645821,
+    "lon": 20.4992009,
+    "source": "https://www.newkaliningrad.ru/catalog/23599525-nash-produkt-gromovoy.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Университетская, 2А",
+    "lat": 54.713971,
+    "lon": 20.509563,
+    "source": "https://www.newkaliningrad.ru/catalog/12003052-dolgovgrupp-16.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Фрунзе, 50А",
+    "lat": 54.712907,
+    "lon": 20.529467,
+    "source": "https://www.newkaliningrad.ru/catalog/23599518-nash-produkt-frunze.html"
+  },
+  {
+    "city": "Калининград",
+    "address": "ул. Черняховского, 15",
+    "lat": 54.7202011,
+    "lon": 20.5092078,
+    "source": "https://www.newkaliningrad.ru/catalog/12003054-dolgovgrupp-18.html"
+  },
+  {
+    "city": "Балтийск",
+    "address": "ул. Ленина, 65",
+    "lat": 54.6565989,
+    "lon": 19.9123755,
+    "source": "https://www.newkaliningrad.ru/catalog/23978794-nash-produkt-baltiysk-lenina-65.html"
+  },
+  {
+    "city": "Васильково",
+    "address": "ул. Артемовская, 1А",
+    "lat": 54.7409611,
+    "lon": 20.583516,
+    "source": "https://www.newkaliningrad.ru/catalog/12003140-dolgovgrupp-37.html"
+  },
+  {
+    "city": "Васильково",
+    "address": "ул. Шатурская, 11",
+    "lat": 54.7425066,
+    "lon": 20.5830565,
+    "source": "https://www.newkaliningrad.ru/catalog/23978787-nash-produkt-vasilkovo-shaturskaya-11.html"
+  },
+  {
+    "city": "Весново",
+    "address": "ул. Южная, 1А",
+    "lat": 54.755602,
+    "lon": 22.3483431,
+    "source": "https://www.newkaliningrad.ru/catalog/12003159-dolgovgrupp-43.html"
+  },
+  {
+    "city": "Гвардейск",
+    "address": "пл Победы, 7",
+    "lat": 54.6472939,
+    "lon": 21.0716593,
+    "source": "https://www.newkaliningrad.ru/catalog/23978802-nash-produkt-gvardeysk-pobedy-7.html"
+  },
+  {
+    "city": "Гвардейск",
+    "address": "ул. Гагарина, 5Б",
+    "lat": 54.6477386,
+    "lon": 21.0726408,
+    "source": "https://www.newkaliningrad.ru/catalog/23599205-nash-produkt-gvardeysk-1.html"
+  },
+  {
+    "city": "Гвардейск",
+    "address": "ул. Мира, 6",
+    "lat": 54.6567054,
+    "lon": 21.0709895,
+    "source": "https://www.newkaliningrad.ru/catalog/23599203-nash-produkt-gvardeysk.html"
+  },
+  {
+    "city": "Гурьевск",
+    "address": "ул Пражский бульвар, 1, пом. 21",
+    "lat": 54.7626237,
+    "lon": 20.6042199,
+    "source": "https://www.newkaliningrad.ru/catalog/23599258-nash-produkt-gurevsk.html"
+  },
+  {
+    "city": "Гурьевск",
+    "address": "ул. Безымянная, 4А",
+    "lat": 54.7803157,
+    "lon": 20.6095786,
+    "source": "https://www.newkaliningrad.ru/catalog/12002990-dolgovgrupp-4.html"
+  },
+  {
+    "city": "Гурьевск",
+    "address": "ул. Калининградское шоссе, 3",
+    "lat": 54.7695971,
+    "lon": 20.6103166,
+    "source": "https://www.newkaliningrad.ru/catalog/23613184-nash-produkt-dostavka.html"
+  },
+  {
+    "city": "Гурьевск",
+    "address": "ул. Крайняя, 3",
+    "lat": 54.7789629,
+    "lon": 20.5959823,
+    "source": "https://www.newkaliningrad.ru/catalog/12002989-dolgovgrupp-3.html"
+  },
+  {
+    "city": "Гурьевск",
+    "address": "ул. Новая, 3",
+    "lat": 54.7748288,
+    "lon": 20.604207,
+    "source": "https://www.newkaliningrad.ru/catalog/12002979-dolgovgrupp-2.html"
+  },
+  {
+    "city": "Гусев",
+    "address": "ул. Вокзальная, 1",
+    "lat": 54.5862742,
+    "lon": 22.1984074,
+    "source": "https://www.newkaliningrad.ru/catalog/23978800-nash-produkt-gusev-vokzalnaya-1.html"
+  },
+  {
+    "city": "Гусев",
+    "address": "ул. Московская, 17",
+    "lat": 54.594136,
+    "lon": 22.202994,
+    "source": "https://www.newkaliningrad.ru/catalog/12003104-dolgovgrupp-29.html"
+  },
+  {
+    "city": "Гусев",
+    "address": "ул. Победы, 25",
+    "lat": 54.586806,
+    "lon": 22.19667,
+    "source": "https://www.newkaliningrad.ru/catalog/12003100-dolgovgrupp-26.html"
+  },
+  {
+    "city": "Гусев",
+    "address": "ул. Толстого, 6",
+    "lat": 54.5928402,
+    "lon": 22.2045975,
+    "source": "https://www.newkaliningrad.ru/catalog/12003102-dolgovgrupp-28.html"
+  },
+  {
+    "city": "Зеленоградск",
+    "address": "ул. Окружная, 9",
+    "lat": 54.9556954,
+    "lon": 20.4868474,
+    "source": "https://www.newkaliningrad.ru/catalog/23978799-nash-produkt-zelenogradsk-b-okruzhnaya-9.html"
+  },
+  {
+    "city": "Зеленоградск",
+    "address": "ул. Тургенева, 1Б",
+    "lat": 54.9590827,
+    "lon": 20.4750472,
+    "source": "https://www.newkaliningrad.ru/catalog/23599217-nash-produkt-zelenogradsk.html"
+  },
+  {
+    "city": "Краснознаменск",
+    "address": "ул. Калининградская, 35",
+    "lat": 54.9425358,
+    "lon": 22.4899038,
+    "source": "https://www.newkaliningrad.ru/catalog/12003153-dolgovgrupp-42.html"
+  },
+  {
+    "city": "Луговое",
+    "address": "ул. Центральная, 2Ж",
+    "lat": 54.6585249,
+    "lon": 20.6355078,
+    "source": "https://www.newkaliningrad.ru/catalog/12003166-dolgovgrupp-44.html"
+  },
+  {
+    "city": "Неман",
+    "address": "ул. Красноармейская, 1",
+    "lat": 55.0374671,
+    "lon": 22.0307479,
+    "source": "https://www.newkaliningrad.ru/catalog/12003150-dolgovgrupp-41.html"
+  },
+  {
+    "city": "Нестеров",
+    "address": "ул. Черняховского, 23",
+    "lat": 54.6298363,
+    "lon": 22.5736297,
+    "source": "https://www.newkaliningrad.ru/catalog/23978782-nash-produkt-nesterov-chernyakhovskogo-23.html"
+  },
+  {
+    "city": "Нестеров",
+    "address": "ул. Черняховского, 38",
+    "lat": 54.628392,
+    "lon": 22.5746836,
+    "source": "https://www.newkaliningrad.ru/catalog/12003107-dolgovgrupp-31.html"
+  },
+  {
+    "city": "Озерск",
+    "address": "ул. Некрасова, 6",
+    "lat": 54.4092413,
+    "lon": 22.0155192,
+    "source": "https://www.newkaliningrad.ru/catalog/23599253-nash-produkt-ozersk.html"
+  },
+  {
+    "city": "Пионерский",
+    "address": "ул. Донская, 5А",
+    "lat": 54.9499922,
+    "lon": 20.2273749,
+    "source": "https://www.newkaliningrad.ru/catalog/23599213-nash-produkt-pionersky.html"
+  },
+  {
+    "city": "Полесск",
+    "address": "ул. Почтовая, 3",
+    "lat": 54.8597437,
+    "lon": 21.1094772,
+    "source": "https://www.newkaliningrad.ru/catalog/23599208-nash-produkt-polessk.html"
+  },
+  {
+    "city": "Светлогорск",
+    "address": "пр-т Калининградский, 28",
+    "lat": 54.9328369,
+    "lon": 20.1621268,
+    "source": "https://www.newkaliningrad.ru/catalog/23978711-nash-produkt-svetlogorsk-kaliningradskiy-prospekt-28.html"
+  },
+  {
+    "city": "Светлогорск",
+    "address": "ул. Пионерская, 22",
+    "lat": 54.9296827,
+    "lon": 20.1585749,
+    "source": "https://www.newkaliningrad.ru/catalog/12003097-dolgovgrupp-24.html"
+  },
+  {
+    "city": "Светлый",
+    "address": "пос. Взморье, ул. Советская, 40А",
+    "lat": 54.6975486,
+    "lon": 20.2441234,
+    "source": "https://www.newkaliningrad.ru/catalog/23978790-nash-produkt-vzmore-sovetskaya-40a.html"
+  },
+  {
+    "city": "Светлый",
+    "address": "ул. Коммунистическая, 3А",
+    "lat": 54.6724102,
+    "lon": 20.1269538,
+    "source": "https://www.newkaliningrad.ru/catalog/23978785-nash-produkt-svetlyy-kommunisticheskaya-3a.html"
+  },
+  {
+    "city": "Светлый",
+    "address": "ул. Лизы Чайкиной, 13",
+    "lat": 54.6759718,
+    "lon": 20.1388511,
+    "source": "https://www.newkaliningrad.ru/catalog/12003028-dolgovgrupp-14.html"
+  },
+  {
+    "city": "Славск",
+    "address": "ул. Советская, 37",
+    "lat": 55.044234,
+    "lon": 21.6815649,
+    "source": "https://www.newkaliningrad.ru/catalog/23599201-nash-produkt-slavsk.html"
+  },
+  {
+    "city": "Советск",
+    "address": "ул. Ленина, 20",
+    "lat": 55.0769144,
+    "lon": 21.8847016,
+    "source": "https://www.newkaliningrad.ru/catalog/12003148-dolgovgrupp-39.html"
+  },
+  {
+    "city": "Советск",
+    "address": "ул. Победы, 28",
+    "lat": 55.0815085,
+    "lon": 21.8967195,
+    "source": "https://www.newkaliningrad.ru/catalog/12003146-dolgovgrupp-38.html"
+  },
+  {
+    "city": "Советск",
+    "address": "ул. Шевченко, 1Б",
+    "lat": 55.0815663,
+    "lon": 21.9050579,
+    "source": "https://www.newkaliningrad.ru/catalog/12003149-dolgovgrupp-40.html"
+  },
+  {
+    "city": "Черняховск",
+    "address": "ул. Курчатова, 8",
+    "lat": 54.6272798,
+    "lon": 21.8128019,
+    "source": "https://www.newkaliningrad.ru/catalog/12003131-dolgovgrupp-35.html"
+  },
+  {
+    "city": "Черняховск",
+    "address": "ул. Ленина, 20",
+    "lat": 54.6333653,
+    "lon": 21.8164288,
+    "source": "https://www.newkaliningrad.ru/catalog/23978708-nash-produkt-chernyakhovsk-lenina-20.html"
+  },
+  {
+    "city": "Черняховск",
+    "address": "ул. Ленинградская, 11",
+    "lat": 54.6439421,
+    "lon": 21.8152586,
+    "source": "https://www.newkaliningrad.ru/catalog/12003130-dolgovgrupp-34.html"
+  },
+  {
+    "city": "Черняховск",
+    "address": "ул. Победы, 44А",
+    "lat": 54.6221938,
+    "lon": 21.7948425,
+    "source": "https://www.newkaliningrad.ru/catalog/23978806-nash-produkt-chernyakhovsk-pobedy-44a.html"
+  },
+  {
+    "city": "Черняховск",
+    "address": "ул. Пушкина, 1, пав. №85",
+    "lat": 54.6312921,
+    "lon": 21.8202314,
+    "source": "https://www.newkaliningrad.ru/catalog/12003115-dolgovgrupp-33.html"
+  },
+  {
+    "city": "Черняховск",
+    "address": "ул. Российская, 16",
+    "lat": 54.6233211,
+    "lon": 21.7991764,
+    "source": "https://www.newkaliningrad.ru/catalog/23599246-nash-produkt-chernyhovsk.html"
+  },
+  {
+    "city": "Черняховск",
+    "address": "ул. Садовая, 4",
+    "lat": 54.63449,
+    "lon": 21.807646,
+    "source": "https://www.newkaliningrad.ru/catalog/12003110-dolgovgrupp-32.html"
+  }
+]
