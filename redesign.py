@@ -55,7 +55,7 @@ def transform_page(path,html):
   s.select_one('.hero-content').append(hero_footer.extract())
   s.select_one('.hero-content').insert_after(media.extract())
   s.select_one('.hero h1').clear();s.select_one('.hero h1').append(BeautifulSoup('<span class="line"><span>ЗЕМЛЯ. ЛЮДИ.</span></span><span class="line"><span>НАСТОЯЩИЙ</span></span><span class="line"><span>ПРОДУКТ.</span></span>','html.parser'))
-  s.select_one('.hero-copy').string='Выращиваем. Производим. Объединяем. Полный агропромышленный цикл на Калининградской земле.'
+  s.select_one('.hero-copy').string='Выращиваем и производим продукты в Калининградской области.'
   intro=s.select_one('#introduction h2');intro.clear();intro.append(BeautifulSoup('БОЛЬШОЕ ДЕЛО.<br>ОТ САМОГО<br>ПЕРВОГО ЗЕРНА.','html.parser'))
   s.select_one('.journey').replace_with(BeautifulSoup(production_stack(),'html.parser'))
   s.select_one('#introduction').insert_after(BeautifulSoup('<div id="production-gallery"></div>','html.parser'))
