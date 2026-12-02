@@ -58,3 +58,12 @@
 }
 @media(prefers-reduced-motion:reduce){.atlas-panel,.atlas-panel>img,.atlas-tab>svg{transition:none}.atlas-content,.lightbox-image img{animation:none}}
 @media(max-width:380px){.cinematic .atlas-heading h2{font-size:clamp(35px,11.5vw,43px)}}
+
+@media (max-width: 760px) {
+  .atlas-panels { width: calc(100% - 2 * var(--pad)); gap: 10px; }
+  .atlas-panel { border-radius: 18px; }
+  .atlas-panel.is-active { height: auto; min-height: 385px; }
+  .atlas-content { position: relative; margin-top: 156px; padding: 22px; }
+  .cinematic .atlas-content h3 { font-size: clamp(30px, 8.5vw, 43px); overflow-wrap: anywhere; }
+  .atlas-panel.is-active:after { background: linear-gradient(180deg,#07150c7a,transparent 25%,#07150ce8 66%,#07150c 100%); }
+}

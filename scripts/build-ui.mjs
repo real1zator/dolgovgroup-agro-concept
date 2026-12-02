@@ -20,6 +20,7 @@ const pages=['/','/fields/','/products/','/equipment/','/eggs/','/about/','/cont
 for(const route of pages){const file=path.join('dist',route.endsWith('/')?route+'index.html':route);let html=readFileSync(file,'utf8');for(const asset of versioned){const original=asset.split('?')[0];html=html.replaceAll('"'+original+'"','"'+asset+'"');}writeFileSync(file,html);}
 const precache=[...pages.filter(f=>f!=='/404.html'),'/manifest.webmanifest',...files,...versioned];
 const version=createHash('sha256');for(const f of precache){const clean=f.split('?')[0];version.update(readFileSync(path.join('dist',clean.endsWith('/')?clean+'index.html':clean)));}
-const key='dolgov-cinematic-'+version.digest('hex').slice(0,12);
-writeFileSync('dist/sw.js',`const CACHE=${JSON.stringify(key)};\nconst PRECACHE=${JSON.stringify(precache)};\n`+readFileSync('src/service-worker.js','utf8'));
+const workerSource=readFileSync('src/service-worker.js','utf8');
+const key='dolgov-cinematic-'+version.update(workerSource).digest('hex').slice(0,12);
+writeFileSync('dist/sw.js',`const CACHE=${JSON.stringify(key)};\nconst PRECACHE=${JSON.stringify(precache)};\n`+workerSource);
 console.log(`Built shadcn UI and PWA: ${precache.length} offline resources, ${key}`);

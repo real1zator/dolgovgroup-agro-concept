@@ -36,7 +36,7 @@ def transform_page(path,html):
  s.head.append(s.new_tag('link',rel='apple-touch-icon',href='/assets/apple-touch-icon.png'))
  s.head.append(s.new_tag('meta',attrs={'name':'apple-mobile-web-app-capable','content':'yes'}))
  s.head.append(s.new_tag('meta',attrs={'name':'mobile-web-app-capable','content':'yes'}))
- s.head.append(s.new_tag('meta',attrs={'name':'apple-mobile-web-app-status-bar-style','content':'black-translucent'}))
+ s.head.append(s.new_tag('meta',attrs={'name':'apple-mobile-web-app-status-bar-style','content':'default'}))
  meta=s.find('meta',attrs={'name':'theme-color'})
  if meta:meta['content']='#0e1b12'
  for n in s.select('.source-note'):
