@@ -16,7 +16,7 @@ body.cinematic{--white:#f2f1e9;--ink:#eeece2;--muted:#a6afa2;--forest:#183923;--
   display: grid;
   align-items: center;
   height: auto;
-  min-height: calc(100svh - 30px);
+  min-height: 100svh;
   max-height: none;
   background: #101914;
 }
@@ -78,6 +78,7 @@ body.cinematic{--white:#f2f1e9;--ink:#eeece2;--muted:#a6afa2;--forest:#183923;--
 .cinematic .hero-photo { object-position: 57% center; }
 .cinematic .hero-stamp { top: auto; right: var(--pad); bottom: 30px; color: #ffe198; background: #101914b8; }
 .cinematic.home-page .header {
+  top: 18px;
   background: #101914f5;
   border-color: #ffffff25;
 }
@@ -124,12 +125,26 @@ body.cinematic{--white:#f2f1e9;--ink:#eeece2;--muted:#a6afa2;--forest:#183923;--
     border-radius: 18px;
   }
   .cinematic .header.inner { top: auto; height: 60px; border-radius: 18px; margin-inline: var(--pad); }
-  .cinematic .hero-content { padding-block: 27px 22px; }
-  .cinematic .hero h1 { font-size: clamp(34px, 10.1vw, 64px); overflow-wrap: anywhere; }
+  .cinematic .hero-content { padding-block: 18px 13px; }
+  .cinematic .hero h1 { font-size: clamp(29px, 9.3vw, 60px); overflow-wrap: anywhere; }
   .cinematic .hero .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 410px; }
   .cinematic .hero .actions .button { display: inline-flex; text-align: center; padding-inline: 8px; line-height: 1.25; min-width: 0; }
   .cinematic .hero-photo { transform: none !important; }
-  .cinematic .hero-media { height: auto; aspect-ratio: 16 / 9; }
+  .cinematic .hero-location { margin-bottom: 10px; }
+  .cinematic .hero-copy { margin-top: 12px; line-height: 1.45; }
+  .cinematic .hero-content .actions { margin-top: 14px; }
+  .cinematic .hero-footer { display: none; }
+  .cinematic .hero-media {
+    height: auto;
+    max-height: clamp(120px, calc(100svh - 420px - env(safe-area-inset-bottom)), 355px);
+    aspect-ratio: 1024 / 682;
+    margin-inline: var(--pad);
+    border-radius: 17px;
+    background: #101914;
+  }
+  .cinematic .hero-media:after { content: none; }
+  .cinematic .hero-photo { object-fit: contain; object-position: center; }
+
   .cinematic .to-top { display: none; }
   .cinematic .office-grid,
   .cinematic .contact-row,
